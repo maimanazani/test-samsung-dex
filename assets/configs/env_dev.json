@@ -1,0 +1,5 @@
+{
+    "env": "development",
+    "debug": true,
+    "baseURL": "https://staging-api.quickbite.menu"
+}

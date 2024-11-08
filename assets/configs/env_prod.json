@@ -1,0 +1,5 @@
+{
+    "env": "production",
+    "debug": false,
+    "baseURL": "https://api.quickbite.menu"
+}
