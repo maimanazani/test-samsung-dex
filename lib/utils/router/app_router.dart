@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter_boilerplate/pages/login/login_page.dart';
+import 'package:flutter_boilerplate/pages/home_page.dart';
 
 part 'app_router.gr.dart';
 
@@ -10,7 +10,7 @@ class AppRouter extends RootStackRouter {
 
   @override
   List<AutoRoute> get routes => [
-        AutoRoute(page: LoginRoute.page, initial: true),
+        AutoRoute(page: HomeRoute.page, initial: true),
       ];
 
   @override
