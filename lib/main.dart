@@ -7,9 +7,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_boilerplate/blocs/auth/auth_cubit.dart';
 import 'package:flutter_boilerplate/modules/aliases.dart';
 import 'package:flutter_boilerplate/modules/dependency_injection/di.dart';
+import 'package:flutter_boilerplate/services/alert_service/alert_service.dart';
 import 'package:flutter_displaymode/flutter_displaymode.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:grock/grock.dart';
 import 'package:universal_platform/universal_platform.dart';
 
 void main() {
@@ -48,16 +48,14 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MultiBlocProvider(
-      providers: [
-        BlocProvider(create: (_) => getIt<AuthCubit>()),
-      ],
+      providers: [BlocProvider(create: (_) => getIt<AuthCubit>())],
       child: ScreenUtilInit(
         designSize: const Size(411, 890),
         minTextAdapt: true,
         splitScreenMode: true,
         builder: (context, child) {
           return MaterialApp.router(
-            scaffoldMessengerKey: Grock.scaffoldMessengerKey,
+            scaffoldMessengerKey: AlertService.scaffoldMessengerKey,
             debugShowCheckedModeBanner: false,
             routerDelegate: AutoRouterDelegate(
               appRouter,

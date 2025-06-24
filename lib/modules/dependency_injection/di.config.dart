@@ -1,3 +1,4 @@
+// dart format width=80
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
 // **************************************************************************
@@ -25,34 +26,34 @@ import 'router_di.dart' as _i863;
 import 'secure_storage_di.dart' as _i114;
 
 extension GetItInjectableX on _i174.GetIt {
-// initializes the registration of main-scope dependencies inside of GetIt
+  // initializes the registration of main-scope dependencies inside of GetIt
   Future<_i174.GetIt> init({
     String? environment,
     _i526.EnvironmentFilter? environmentFilter,
   }) async {
-    final gh = _i526.GetItHelper(
-      this,
-      environment,
-      environmentFilter,
-    );
+    final gh = _i526.GetItHelper(this, environment, environmentFilter);
     final networkInfoInjection = _$NetworkInfoInjection();
     final routerInjection = _$RouterInjection();
     final secureStorageInjection = _$SecureStorageInjection();
     final dioInjection = _$DioInjection();
     gh.factory<_i161.InternetConnection>(
-        () => networkInfoInjection.networkInfo);
+      () => networkInfoInjection.networkInfo,
+    );
     gh.factory<_i462.AppRouter>(() => routerInjection.router());
     gh.factory<_i558.FlutterSecureStorage>(
-        () => secureStorageInjection.storage());
+      () => secureStorageInjection.storage(),
+    );
     await gh.singletonAsync<_i509.EnvModel>(
       () => _i509.EnvModel.create(),
       preResolve: true,
     );
     gh.factory<_i361.Dio>(() => dioInjection.dio(gh<_i509.EnvModel>()));
     gh.lazySingleton<_i937.AuthRepository>(
-        () => _i937.AuthRepository(gh<_i361.Dio>()));
+      () => _i937.AuthRepository(gh<_i361.Dio>()),
+    );
     gh.lazySingleton<_i145.AuthCubit>(
-        () => _i145.AuthCubit(gh<_i937.AuthRepository>()));
+      () => _i145.AuthCubit(gh<_i937.AuthRepository>()),
+    );
     return this;
   }
 }

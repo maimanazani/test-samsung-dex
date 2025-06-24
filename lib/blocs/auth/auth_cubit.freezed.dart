@@ -12,7 +12,8 @@ part of 'auth_cubit.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$AuthState {
@@ -20,40 +21,34 @@ mixin _$AuthState {
   TResult when<TResult extends Object?>({
     required TResult Function() loading,
     required TResult Function() unauthenticated,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? loading,
     TResult? Function()? unauthenticated,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? loading,
     TResult Function()? unauthenticated,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_AuthLoadingState value) loading,
     required TResult Function(_AuthUnauthenticatedState value) unauthenticated,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_AuthLoadingState value)? loading,
     TResult? Function(_AuthUnauthenticatedState value)? unauthenticated,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_AuthLoadingState value)? loading,
     TResult Function(_AuthUnauthenticatedState value)? unauthenticated,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -71,22 +66,30 @@ class _$AuthStateCopyWithImpl<$Res, $Val extends AuthState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
 abstract class _$$AuthLoadingStateImplCopyWith<$Res> {
-  factory _$$AuthLoadingStateImplCopyWith(_$AuthLoadingStateImpl value,
-          $Res Function(_$AuthLoadingStateImpl) then) =
-      __$$AuthLoadingStateImplCopyWithImpl<$Res>;
+  factory _$$AuthLoadingStateImplCopyWith(
+    _$AuthLoadingStateImpl value,
+    $Res Function(_$AuthLoadingStateImpl) then,
+  ) = __$$AuthLoadingStateImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$AuthLoadingStateImplCopyWithImpl<$Res>
     extends _$AuthStateCopyWithImpl<$Res, _$AuthLoadingStateImpl>
     implements _$$AuthLoadingStateImplCopyWith<$Res> {
-  __$$AuthLoadingStateImplCopyWithImpl(_$AuthLoadingStateImpl _value,
-      $Res Function(_$AuthLoadingStateImpl) _then)
-      : super(_value, _then);
+  __$$AuthLoadingStateImplCopyWithImpl(
+    _$AuthLoadingStateImpl _value,
+    $Res Function(_$AuthLoadingStateImpl) _then,
+  ) : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -178,9 +181,9 @@ abstract class _AuthLoadingState implements AuthState {
 /// @nodoc
 abstract class _$$AuthUnauthenticatedStateImplCopyWith<$Res> {
   factory _$$AuthUnauthenticatedStateImplCopyWith(
-          _$AuthUnauthenticatedStateImpl value,
-          $Res Function(_$AuthUnauthenticatedStateImpl) then) =
-      __$$AuthUnauthenticatedStateImplCopyWithImpl<$Res>;
+    _$AuthUnauthenticatedStateImpl value,
+    $Res Function(_$AuthUnauthenticatedStateImpl) then,
+  ) = __$$AuthUnauthenticatedStateImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -188,9 +191,12 @@ class __$$AuthUnauthenticatedStateImplCopyWithImpl<$Res>
     extends _$AuthStateCopyWithImpl<$Res, _$AuthUnauthenticatedStateImpl>
     implements _$$AuthUnauthenticatedStateImplCopyWith<$Res> {
   __$$AuthUnauthenticatedStateImplCopyWithImpl(
-      _$AuthUnauthenticatedStateImpl _value,
-      $Res Function(_$AuthUnauthenticatedStateImpl) _then)
-      : super(_value, _then);
+    _$AuthUnauthenticatedStateImpl _value,
+    $Res Function(_$AuthUnauthenticatedStateImpl) _then,
+  ) : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc

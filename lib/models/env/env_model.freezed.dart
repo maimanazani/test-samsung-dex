@@ -12,7 +12,8 @@ part of 'env_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 EnvModel _$EnvModelFromJson(Map<String, dynamic> json) {
   return _EnvModel.fromJson(json);
@@ -24,8 +25,12 @@ mixin _$EnvModel {
   bool get debug => throw _privateConstructorUsedError;
   String get baseURL => throw _privateConstructorUsedError;
 
+  /// Serializes this EnvModel to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EnvModel
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EnvModelCopyWith<EnvModel> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -48,6 +53,8 @@ class _$EnvModelCopyWithImpl<$Res, $Val extends EnvModel>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EnvModel
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -55,20 +62,26 @@ class _$EnvModelCopyWithImpl<$Res, $Val extends EnvModel>
     Object? debug = null,
     Object? baseURL = null,
   }) {
-    return _then(_value.copyWith(
-      env: null == env
-          ? _value.env
-          : env // ignore: cast_nullable_to_non_nullable
-              as String,
-      debug: null == debug
-          ? _value.debug
-          : debug // ignore: cast_nullable_to_non_nullable
-              as bool,
-      baseURL: null == baseURL
-          ? _value.baseURL
-          : baseURL // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+            env:
+                null == env
+                    ? _value.env
+                    : env // ignore: cast_nullable_to_non_nullable
+                        as String,
+            debug:
+                null == debug
+                    ? _value.debug
+                    : debug // ignore: cast_nullable_to_non_nullable
+                        as bool,
+            baseURL:
+                null == baseURL
+                    ? _value.baseURL
+                    : baseURL // ignore: cast_nullable_to_non_nullable
+                        as String,
+          )
+          as $Val,
+    );
   }
 }
 
@@ -76,8 +89,9 @@ class _$EnvModelCopyWithImpl<$Res, $Val extends EnvModel>
 abstract class _$$EnvModelImplCopyWith<$Res>
     implements $EnvModelCopyWith<$Res> {
   factory _$$EnvModelImplCopyWith(
-          _$EnvModelImpl value, $Res Function(_$EnvModelImpl) then) =
-      __$$EnvModelImplCopyWithImpl<$Res>;
+    _$EnvModelImpl value,
+    $Res Function(_$EnvModelImpl) then,
+  ) = __$$EnvModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String env, bool debug, String baseURL});
@@ -88,9 +102,12 @@ class __$$EnvModelImplCopyWithImpl<$Res>
     extends _$EnvModelCopyWithImpl<$Res, _$EnvModelImpl>
     implements _$$EnvModelImplCopyWith<$Res> {
   __$$EnvModelImplCopyWithImpl(
-      _$EnvModelImpl _value, $Res Function(_$EnvModelImpl) _then)
-      : super(_value, _then);
+    _$EnvModelImpl _value,
+    $Res Function(_$EnvModelImpl) _then,
+  ) : super(_value, _then);
 
+  /// Create a copy of EnvModel
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -98,29 +115,36 @@ class __$$EnvModelImplCopyWithImpl<$Res>
     Object? debug = null,
     Object? baseURL = null,
   }) {
-    return _then(_$EnvModelImpl(
-      env: null == env
-          ? _value.env
-          : env // ignore: cast_nullable_to_non_nullable
-              as String,
-      debug: null == debug
-          ? _value.debug
-          : debug // ignore: cast_nullable_to_non_nullable
-              as bool,
-      baseURL: null == baseURL
-          ? _value.baseURL
-          : baseURL // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+    return _then(
+      _$EnvModelImpl(
+        env:
+            null == env
+                ? _value.env
+                : env // ignore: cast_nullable_to_non_nullable
+                    as String,
+        debug:
+            null == debug
+                ? _value.debug
+                : debug // ignore: cast_nullable_to_non_nullable
+                    as bool,
+        baseURL:
+            null == baseURL
+                ? _value.baseURL
+                : baseURL // ignore: cast_nullable_to_non_nullable
+                    as String,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$EnvModelImpl extends _EnvModel {
-  _$EnvModelImpl(
-      {required this.env, required this.debug, required this.baseURL})
-      : super._();
+  _$EnvModelImpl({
+    required this.env,
+    required this.debug,
+    required this.baseURL,
+  }) : super._();
 
   factory _$EnvModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$EnvModelImplFromJson(json);
@@ -147,11 +171,13 @@ class _$EnvModelImpl extends _EnvModel {
             (identical(other.baseURL, baseURL) || other.baseURL == baseURL));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(runtimeType, env, debug, baseURL);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EnvModel
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EnvModelImplCopyWith<_$EnvModelImpl> get copyWith =>
@@ -159,17 +185,16 @@ class _$EnvModelImpl extends _EnvModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$EnvModelImplToJson(
-      this,
-    );
+    return _$$EnvModelImplToJson(this);
   }
 }
 
 abstract class _EnvModel extends EnvModel {
-  factory _EnvModel(
-      {required final String env,
-      required final bool debug,
-      required final String baseURL}) = _$EnvModelImpl;
+  factory _EnvModel({
+    required final String env,
+    required final bool debug,
+    required final String baseURL,
+  }) = _$EnvModelImpl;
   _EnvModel._() : super._();
 
   factory _EnvModel.fromJson(Map<String, dynamic> json) =
@@ -181,8 +206,11 @@ abstract class _EnvModel extends EnvModel {
   bool get debug;
   @override
   String get baseURL;
+
+  /// Create a copy of EnvModel
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EnvModelImplCopyWith<_$EnvModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
