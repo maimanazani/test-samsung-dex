@@ -24,9 +24,10 @@ void main() {
       }
 
       if (UniversalPlatform.isAndroid || UniversalPlatform.isIOS) {
-        await SystemChrome.setPreferredOrientations(
-          [DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight],
-        );
+        await SystemChrome.setPreferredOrientations([
+          DeviceOrientation.portraitUp,
+          DeviceOrientation.portraitDown,
+        ]);
       }
       SystemChrome.setSystemUIOverlayStyle(
         const SystemUiOverlayStyle(statusBarColor: Colors.transparent),
@@ -51,7 +52,7 @@ class MyApp extends StatelessWidget {
         BlocProvider(create: (_) => getIt<AuthCubit>()),
       ],
       child: ScreenUtilInit(
-        designSize: const Size(1133, 744),
+        designSize: const Size(411, 890),
         minTextAdapt: true,
         splitScreenMode: true,
         builder: (context, child) {
