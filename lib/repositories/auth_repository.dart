@@ -13,12 +13,12 @@ class AuthRepository {
     required String username,
     required String password,
   }) async {
-    final response = await _dioClient.post(
-      '/api/v1/restaurant-users/login',
-      data: {
-        "restaurant_user": {"email": username, "password": password}
-      },
-    );
-    return DC.data(UserModel.fromJson(response.data));
+    // final response = await _dioClient.post(
+    //   '/api/v1/restaurant-users/login',
+    //   data: {
+    //     "restaurant_user": {"email": username, "password": password}
+    //   },
+    // );
+    return DC.data(UserModel.fromJson({}));
   }
 }

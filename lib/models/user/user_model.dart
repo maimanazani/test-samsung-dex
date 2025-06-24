@@ -7,11 +7,11 @@ part 'user_model.g.dart';
 class UserModel with _$UserModel {
   @JsonSerializable(fieldRename: FieldRename.snake)
   factory UserModel({
-    required String id,
-    required String firstName,
-    required String lastName,
-    required String fullName,
-    required String email,
+    String? id,
+    String? firstName,
+    String? lastName,
+    String? fullName,
+    String? email,
   }) = _UserModel;
 
   UserModel._();

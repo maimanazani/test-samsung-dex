@@ -384,6 +384,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.3.2"
+  grock:
+    dependency: "direct main"
+    description:
+      name: grock
+      sha256: b853e195976f323fa1c174870a1c35f4299264d4ca963e54c08da403678d2e0d
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.5.7"
   http:
     dependency: transitive
     description:
@@ -557,6 +565,14 @@ packages:
     description:
       name: package_config
       sha256: "1c5b77ccc91e4823a5af61ee74e6b972db1ef98c2ff5a18d3161c982a55448bd"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.1.0"
+  page_transition:
+    dependency: transitive
+    description:
+      name: page_transition
+      sha256: dee976b1f23de9bbef5cd512fe567e9f6278caee11f5eaca9a2115c19dc49ef6
       url: "https://pub.dev"
     source: hosted
     version: "2.1.0"

@@ -26,7 +26,7 @@ class AuthCubit extends Cubit<AuthState> {
     );
 
     response.pick(
-      // onError: (alert) => emit(AuthState.failed(alert: alert)),
+      //  onError: (alert) => emit(AuthState.failed(alert: alert)),
       onData: (auth) async => emit(AuthState.unauthenticated()),
     );
   }

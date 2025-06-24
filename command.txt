@@ -1,3 +1,4 @@
+[RUN if change models, freeze]
 fvm dart run build_runner build --delete-conflicting-outputs
 
 flutter build apk --release --dart-define=APP_ENV=env_prod

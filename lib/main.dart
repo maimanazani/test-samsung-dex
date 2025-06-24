@@ -9,6 +9,7 @@ import 'package:flutter_boilerplate/modules/aliases.dart';
 import 'package:flutter_boilerplate/modules/dependency_injection/di.dart';
 import 'package:flutter_displaymode/flutter_displaymode.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:grock/grock.dart';
 import 'package:universal_platform/universal_platform.dart';
 
 void main() {
@@ -16,7 +17,7 @@ void main() {
     () async {
       WidgetsFlutterBinding.ensureInitialized();
 
-      configureDependencyInjection();
+      await configureDependencyInjection();
 
       if (UniversalPlatform.isAndroid) {
         await FlutterDisplayMode.setHighRefreshRate();
@@ -34,8 +35,8 @@ void main() {
       runApp(const MyApp());
     },
     (error, stackTrace) {
-      print('Caught error: $error');
-      print('Stack trace: $stackTrace');
+      debugPrint('Caught error: $error');
+      debugPrint('Stack trace: $stackTrace');
     },
   );
 }
@@ -55,7 +56,7 @@ class MyApp extends StatelessWidget {
         splitScreenMode: true,
         builder: (context, child) {
           return MaterialApp.router(
-            // debugShowMaterialGrid: true,
+            scaffoldMessengerKey: Grock.scaffoldMessengerKey,
             debugShowCheckedModeBanner: false,
             routerDelegate: AutoRouterDelegate(
               appRouter,

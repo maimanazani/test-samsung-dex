@@ -9,4 +9,4 @@ final getIt = GetIt.instance;
   preferRelativeImports: true,
   asExtension: true,
 )
-void configureDependencyInjection() => getIt.init();
+Future<void> configureDependencyInjection() async => await getIt.init();

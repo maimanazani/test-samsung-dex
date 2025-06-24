@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_boilerplate/constants/api.dart';
-import 'package:flutter_boilerplate/constants/insets.dart';
 
 final Constants $constants = Constants();
 
@@ -14,6 +13,4 @@ class Constants {
   }
 
   late final api = API();
-
-  late final insets = Insets();
 }
